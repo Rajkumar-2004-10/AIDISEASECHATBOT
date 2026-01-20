@@ -30,4 +30,4 @@ This project helps users get an early idea of possible diseases and encourages t
 
 ## How to run the project
 bash
-python app.py
+- python app.py
